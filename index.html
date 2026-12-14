@@ -1,0 +1,1489 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>DiveSphere | Home</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+          rel="stylesheet">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap"
+          rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <header class="header">
+
+        <nav class="navbar navbar-expand-lg">
+
+            <div class="container-fluid nav-container">
+
+                <!-- Logo -->
+                <a class="navbar-brand" href="index.html">
+
+                    <img src="image/logo.png"
+                         alt="DiveSphere Logo">
+
+                    <span>DiveSphere</span>
+
+                </a>
+
+                <!-- Mobile Menu Button -->
+                <button class="navbar-toggler"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#navbarMenu">
+
+                    <span class="navbar-toggler-icon"></span>
+
+                </button>
+
+                <!-- Navigation Menu -->
+                <div class="collapse navbar-collapse"
+                     id="navbarMenu">
+
+                    <ul class="navbar-nav">
+
+                        <li class="nav-item">
+                            <a class="nav-link active"
+                               href="index.html">
+                                Home
+                            </a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link"
+                               href="information.html">
+                                Information
+                            </a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link"
+                               href="explore.html">
+                                Explore
+                            </a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link"
+                               href="equipment.html">
+                                Equipment
+                            </a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link"
+                               href="class.html">
+                                Class
+                            </a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link"
+                               href="activities.html">
+                                Activities
+                            </a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link"
+                               href="volunteerism.html">
+                                Volunteerism
+                            </a>
+                        </li>
+
+                    </ul>
+
+                </div>
+
+            </div>
+
+        </nav>
+
+    </header>
+
+
+<!-- =========================
+     HERO BANNER
+========================== -->
+
+<section class="hero">
+
+    <div class="hero-content">
+
+        <p class="hero-subtitle">
+            Discover the Hidden Wonders Beneath Malaysia’s Waters
+        </p>
+
+        <h1>
+            EXPLORE THE DEPTHS
+            <br>
+            OF MALAYSIA
+        </h1>
+
+        <p class="hero-description">
+            From the vibrant coral reefs of Pulau Redang and
+            Perhentian to the world-famous walls of Sipadan,
+            DiveSphere is your complete guide to safe diving,
+            certified courses, thrilling underwater activities,
+            and marine conservation.
+        </p>
+
+        <div class="hero-buttons">
+
+            <a href="activities.html" class="btn-book">
+                Book Now
+            </a>
+
+            <a href="explore.html" class="btn-see">
+                See All
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- =========================
+     SEARCH BAR
+========================== -->
+
+<section class="dive-search">
+
+    <form class="search-container" id="diveSearchForm">
+
+        <!-- Destination -->
+
+        <div class="search-item">
+
+            <div class="search-icon">
+                <i class="bi bi-geo-alt-fill"></i>
+            </div>
+
+            <div class="search-details">
+
+                <label for="destination">
+                    Destination
+                </label>
+
+                <select id="destination" required>
+
+                    <option value="" disabled selected>
+                        Where to dive?
+                    </option>
+
+                    <option value="sipadan">
+                        Sipadan Island
+                    </option>
+
+                    <option value="redang">
+                        Redang Island
+                    </option>
+
+                    <option value="perhentian">
+                        Perhentian Island
+                    </option>
+
+                    <option value="tioman">
+                        Tioman Island
+                    </option>
+
+                    <option value="tenggol">
+                        Tenggol Island
+                    </option>
+
+                    <option value="mabul">
+                        Mabul Island
+                    </option>
+
+                    <option value="lankayan">
+                        Lankayan Island
+                    </option>
+
+                </select>
+
+            </div>
+
+        </div>
+
+        <!-- Experience Level -->
+
+        <div class="search-item">
+
+            <div class="search-icon">
+                <i class="bi bi-person"></i>
+            </div>
+
+            <div class="search-details">
+
+                <label for="experience">
+                    Experience Level
+                </label>
+
+                <select id="experience" required>
+
+                    <option value="" disabled selected>
+                        Select your level
+                    </option>
+
+                    <option value="beginner">
+                        Beginner
+                    </option>
+
+                    <option value="intermediate">
+                        Intermediate
+                    </option>
+
+                    <option value="advanced">
+                        Advanced
+                    </option>
+
+                </select>
+
+            </div>
+
+        </div>
+
+        <!-- Dates -->
+
+        <div class="search-item search-date">
+
+            <div class="search-icon">
+                <i class="bi bi-calendar-event-fill"></i>
+            </div>
+
+            <div class="search-details">
+
+                <label for="travelDate">
+                    Dates
+                </label>
+
+                <div class="date-wrapper">
+
+                    <input type="date"
+                        id="travelDate"
+                        required>
+
+                    <i class="bi bi-chevron-down date-arrow"></i>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Search Button -->
+
+        <div class="search-action">
+
+            <button type="submit"
+                    class="search-button">
+
+                Search
+
+            </button>
+
+        </div>
+
+    </form>
+
+</section>
+
+
+<!-- =========================
+     PLAN YOUR DIVING JOURNEY
+========================== -->
+
+<section class="diving-journey">
+
+    <!-- Section Heading -->
+
+    <div class="journey-heading">
+
+        <p class="journey-subtitle">
+            PLAN YOUR DIVING JOURNEY WITH US
+        </p>
+
+        <h2>
+            Plan Your Diving Journey With Us
+        </h2>
+
+        <p class="journey-description">
+            From choosing your dream island to gearing up with certified
+            <br>
+            instructors, booking your next underwater adventure takes
+            <br>
+            just three simple steps.
+        </p>
+
+    </div>
+
+    <!-- Journey Steps -->
+
+    <div class="journey-steps">
+
+        <!-- Step 1: Choose Location -->
+
+        <div class="journey-step">
+
+            <div class="journey-icon">
+
+                <i class="bi bi-geo-alt-fill"></i>
+
+            </div>
+
+            <h3>Choose Location</h3>
+
+            <p>
+                Browse top Malaysian dive spots, from
+                beginner-friendly coral gardens in Redang
+                to deep-water walls in Sipadan.
+            </p>
+
+        </div>
+
+        <!-- First Curved Line -->
+
+        <div class="journey-curve curve-one">
+
+            <svg viewBox="0 0 320 90"
+                 preserveAspectRatio="none">
+
+                <path d="M 0 75 C 135 105, 145 -15, 320 8"
+                      fill="none"
+                      stroke="#69717C"
+                      stroke-width="1"/>
+
+            </svg>
+
+        </div>
+
+        <!-- Step 2: Select Date -->
+
+        <div class="journey-step">
+
+            <div class="journey-icon">
+
+                <i class="bi bi-calendar-fill"></i>
+
+            </div>
+
+            <h3>Select Date</h3>
+
+            <p>
+                Check seasonal visibility, pick your
+                preferred travel dates, and customize your
+                dive package or certification course.
+            </p>
+
+        </div>
+
+        <!-- Second Curved Line -->
+
+        <div class="journey-curve curve-two">
+
+            <svg viewBox="0 0 320 90"
+                 preserveAspectRatio="none">
+
+                <path d="M 0 75 C 135 105, 145 -15, 320 8"
+                      fill="none"
+                      stroke="#69717C"
+                      stroke-width="1"/>
+
+            </svg>
+
+        </div>
+
+        <!-- Step 3: Start Diving -->
+
+        <div class="journey-step">
+
+            <div class="journey-icon">
+
+                <img src="image/diving-icon.png"
+                     alt="Diving Icon">
+
+            </div>
+
+            <h3>Start Diving</h3>
+
+            <p>
+                Meet your certified dive master at the jetty,
+                get fitted with safety gear, and explore
+                Malaysia’s marine life.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     POPULAR DIVE PACKAGES
+========================== -->
+
+<section class="dive-packages">
+
+    <!-- Section Heading -->
+
+    <div class="packages-heading">
+
+        <p class="packages-subtitle">
+            POPULAR DIVE PACKAGES
+        </p>
+
+        <h2>Popular Dive Packages</h2>
+
+        <p class="packages-description">
+            Explore top-rated diving spots, guided boat trips and certified PADI
+            <br>
+            courses across Malaysia’s clearest waters.
+        </p>
+
+    </div>
+
+    <!-- Package Category Tabs -->
+
+    <div class="package-tabs">
+
+        <button type="button" class="package-tab active"
+                data-filter="all">
+            Popular
+        </button>
+
+        <button type="button" class="package-tab"
+                data-filter="fun-dive">
+            Fun Dives
+        </button>
+
+        <button type="button" class="package-tab"
+                data-filter="padi">
+            Padi Courses
+        </button>
+
+        <button type="button" class="package-tab"
+                data-filter="snorkelling">
+            Snorkelling
+        </button>
+
+    </div>
+
+    <!-- Package Cards -->
+
+    <div class="container-fluid package-container">
+
+        <div class="row package-grid">
+
+            <!-- Card 1: Sipadan -->
+
+            <div class="col-12 col-sm-6 col-lg-3 package-item"
+                 data-category="fun-dive">
+
+                <div class="dive-card">
+
+                    <div class="package-image">
+
+                        <img src="image/sipadan.jpeg"
+                             alt="Sipadan Wall Dive">
+
+                        <button type="button"
+                                class="favourite-btn"
+                                aria-label="Favourite Sipadan"
+                                aria-pressed="false">
+                            <i class="bi bi-heart"></i>
+                        </button>
+
+                    </div>
+
+                    <div class="package-body">
+
+                        <h3>Sipadan Wall Dive</h3>
+
+                        <p class="package-location">
+                            <i class="bi bi-geo-alt-fill"></i>
+                            Semporna, Sabah
+                        </p>
+
+                        <hr>
+
+                        <p class="package-price">
+                            RM450<span>/ trip</span>
+                        </p>
+
+                        <button type="button" class="package-book">
+                            Book Now
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Card 2: Redang -->
+
+            <div class="col-12 col-sm-6 col-lg-3 package-item"
+                 data-category="fun-dive snorkelling">
+
+                <div class="dive-card">
+
+                    <div class="package-image">
+
+                        <img src="image/redang.jpeg"
+                             alt="Pulau Redang Coral Reef">
+
+                        <button type="button"
+                                class="favourite-btn"
+                                aria-label="Favourite Redang"
+                                aria-pressed="false">
+                            <i class="bi bi-heart"></i>
+                        </button>
+
+                    </div>
+
+                    <div class="package-body">
+
+                        <h3>Pulau Redang Coral Reef</h3>
+
+                        <p class="package-location">
+                            <i class="bi bi-geo-alt-fill"></i>
+                            Redang, Terengganu
+                        </p>
+
+                        <hr>
+
+                        <p class="package-price">
+                            RM280<span>/ trip</span>
+                        </p>
+
+                        <button type="button" class="package-book">
+                            Book Now
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Card 3: Perhentian -->
+
+            <div class="col-12 col-sm-6 col-lg-3 package-item"
+                 data-category="fun-dive">
+
+                <div class="dive-card">
+
+                    <div class="package-image">
+
+                        <img src="image/perhentian.jpeg"
+                             alt="Perhentian Wreck Dive">
+
+                        <button type="button"
+                                class="favourite-btn"
+                                aria-label="Favourite Perhentian"
+                                aria-pressed="false">
+                            <i class="bi bi-heart"></i>
+                        </button>
+
+                    </div>
+
+                    <div class="package-body">
+
+                        <h3>Perhentian Wreck Dive</h3>
+
+                        <p class="package-location">
+                            <i class="bi bi-geo-alt-fill"></i>
+                            Perhentian, Terengganu
+                        </p>
+
+                        <hr>
+
+                        <p class="package-price">
+                            RM320<span>/ trip</span>
+                        </p>
+
+                        <button type="button" class="package-book">
+                            Book Now
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Card 4: Tioman -->
+
+            <div class="col-12 col-sm-6 col-lg-3 package-item"
+                 data-category="fun-dive">
+
+                <div class="dive-card">
+
+                    <div class="package-image">
+
+                        <img src="image/tioman.jpeg"
+                             alt="Tioman Island Fun Dive">
+
+                        <button type="button"
+                                class="favourite-btn"
+                                aria-label="Favourite Tioman"
+                                aria-pressed="false">
+                            <i class="bi bi-heart"></i>
+                        </button>
+
+                    </div>
+
+                    <div class="package-body">
+
+                        <h3>Tioman Island Fun Dive</h3>
+
+                        <p class="package-location">
+                            <i class="bi bi-geo-alt-fill"></i>
+                            Tioman, Pahang
+                        </p>
+
+                        <hr>
+
+                        <p class="package-price">
+                            RM300<span>/ trip</span>
+                        </p>
+
+                        <button type="button" class="package-book">
+                            Book Now
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Card 5: PADI Open Water -->
+
+            <div class="col-12 col-sm-6 col-lg-3 package-item"
+                 data-category="padi">
+
+                <div class="dive-card">
+
+                    <div class="package-image">
+
+                        <img src="image/padi.jpeg"
+                             alt="PADI Open Water Course">
+
+                        <button type="button"
+                                class="favourite-btn"
+                                aria-label="Favourite PADI Course"
+                                aria-pressed="false">
+                            <i class="bi bi-heart"></i>
+                        </button>
+
+                    </div>
+
+                    <div class="package-body">
+
+                        <h3>PADI Open Water Course</h3>
+
+                        <p class="package-location">
+                            <i class="bi bi-geo-alt-fill"></i>
+                            Bergantung pada dive centre
+                        </p>
+
+                        <hr>
+
+                        <p class="package-price">
+                            RM1250<span>/ trip</span>
+                        </p>
+
+                        <button type="button" class="package-book">
+                            Book Now
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Card 6: Tenggol -->
+
+            <div class="col-12 col-sm-6 col-lg-3 package-item"
+                 data-category="fun-dive">
+
+                <div class="dive-card">
+
+                    <div class="package-image">
+
+                        <img src="image/tenggol.jpeg"
+                             alt="Tenggol Island Drift Dive">
+
+                        <button type="button"
+                                class="favourite-btn"
+                                aria-label="Favourite Tenggol"
+                                aria-pressed="false">
+                            <i class="bi bi-heart"></i>
+                        </button>
+
+                    </div>
+
+                    <div class="package-body">
+
+                        <h3>Tenggol Island Drift Dive</h3>
+
+                        <p class="package-location">
+                            <i class="bi bi-geo-alt-fill"></i>
+                            Tenggol, Terengganu
+                        </p>
+
+                        <hr>
+
+                        <p class="package-price">
+                            RM350<span>/ trip</span>
+                        </p>
+
+                        <button type="button" class="package-book">
+                            Book Now
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Card 7: Mabul -->
+
+            <div class="col-12 col-sm-6 col-lg-3 package-item"
+                 data-category="fun-dive">
+
+                <div class="dive-card">
+
+                    <div class="package-image">
+
+                        <img src="image/mabul.jpeg"
+                             alt="Mabul Macro Dive">
+
+                        <button type="button"
+                                class="favourite-btn"
+                                aria-label="Favourite Mabul"
+                                aria-pressed="false">
+                            <i class="bi bi-heart"></i>
+                        </button>
+
+                    </div>
+
+                    <div class="package-body">
+
+                        <h3>Mabul Macro Dive</h3>
+
+                        <p class="package-location">
+                            <i class="bi bi-geo-alt-fill"></i>
+                            Semporna, Sabah
+                        </p>
+
+                        <hr>
+
+                        <p class="package-price">
+                            RM420<span>/ trip</span>
+                        </p>
+
+                        <button type="button" class="package-book">
+                            Book Now
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Card 8: Lankayan -->
+
+            <div class="col-12 col-sm-6 col-lg-3 package-item"
+                 data-category="fun-dive">
+
+                <div class="dive-card">
+
+                    <div class="package-image">
+
+                        <img src="image/lankayan.jpeg"
+                             alt="Lankayan Reef Discovery">
+
+                        <button type="button"
+                                class="favourite-btn"
+                                aria-label="Favourite Lankayan"
+                                aria-pressed="false">
+                            <i class="bi bi-heart"></i>
+                        </button>
+
+                    </div>
+
+                    <div class="package-body">
+
+                        <h3>Lankayan Reef Discovery</h3>
+
+                        <p class="package-location">
+                            <i class="bi bi-geo-alt-fill"></i>
+                            Sandakan, Sabah
+                        </p>
+
+                        <hr>
+
+                        <p class="package-price">
+                            RM390<span>/ trip</span>
+                        </p>
+
+                        <button type="button" class="package-book">
+                            Book Now
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- View All Packages -->
+
+    <div class="view-packages">
+
+        <a href="activities.html">
+            View All Packages
+            <i class="bi bi-arrow-right"></i>
+        </a>
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     WHY CHOOSE DIVESPHERE
+========================== -->
+
+<section class="why-choose">
+
+    <div class="why-container">
+
+        <!-- Left Side: Turtle Image -->
+
+        <div class="why-image">
+
+            <img src="image/turtle.jpeg"
+                 alt="Sea Turtle">
+
+        </div>
+
+        <!-- Right Side: Content -->
+
+        <div class="why-content">
+
+            <p class="why-subtitle">
+                WHY CHOOSE DIVESPHERE
+            </p>
+
+            <h2>Why Choose DiveSphere</h2>
+
+            <!-- Customer Support -->
+
+            <div class="why-item">
+
+                <div class="why-icon">
+
+                    <i class="bi bi-telephone-fill"></i>
+
+                </div>
+
+                <div class="why-details">
+
+                    <h3>Customer Support</h3>
+
+                    <p>
+                        Get 24/7 assistance from our local dive team
+                        before, during, and after your trip.
+                    </p>
+
+                </div>
+
+            </div>
+
+            <!-- Best Price Guarantee -->
+
+            <div class="why-item">
+
+                <div class="why-icon">
+
+                    <i class="bi bi-tags-fill"></i>
+
+                </div>
+
+                <div class="why-details">
+
+                    <h3>Best Price Guarantee</h3>
+
+                    <p>
+                        Enjoy transparent pricing on dive packages
+                        and courses with zero hidden boat or gear fees.
+                    </p>
+
+                </div>
+
+            </div>
+
+            <!-- Top Dive Location -->
+
+            <div class="why-item">
+
+                <div class="why-icon">
+
+                    <i class="bi bi-geo-alt-fill"></i>
+
+                </div>
+
+                <div class="why-details">
+
+                    <h3>Top Dive Location</h3>
+
+                    <p>
+                        Access over 40 premier dive sites across
+                        Sipadan, Redang, Perhentian, and Tioman.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     MORE THAN JUST A DIVE
+========================== -->
+
+<section class="more-dive">
+
+    <!-- Section Heading -->
+
+    <div class="more-dive-heading">
+
+        <p class="more-dive-subtitle">
+            EXPLORE &amp; PROTECT THE OCEAN
+        </p>
+
+        <h2>More Than Just a Dive</h2>
+
+    </div>
+
+    <!-- Banner Container -->
+
+    <div class="more-dive-container">
+
+        <!-- Explore the Ocean -->
+
+        <a href="explore.html" class="more-dive-card">
+
+            <img src="image/explore-ocean.avif"
+                 alt="Explore the Ocean">
+
+            <div class="more-dive-content">
+
+                <div class="more-dive-text">
+
+                    <h3>Explore the Ocean</h3>
+
+                    <p>Discover underwater destinations</p>
+
+                </div>
+
+                <div class="more-dive-arrow explore-arrow">
+
+                    <i class="bi bi-chevron-right"></i>
+
+                </div>
+
+            </div>
+
+        </a>
+
+        <!-- Protect Marine Life -->
+
+        <a href="volunteerism.html" class="more-dive-card">
+
+            <img src="image/marine-life.jpeg"
+                 alt="Protect Marine Life">
+
+            <div class="more-dive-content">
+
+                <div class="more-dive-text">
+
+                    <h3>Protect Marine Life</h3>
+
+                    <p>Join ocean conservation activities</p>
+
+                </div>
+
+                <div class="more-dive-arrow protect-arrow">
+
+                    <i class="bi bi-chevron-right"></i>
+
+                </div>
+
+            </div>
+
+        </a>
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     HAPPY DIVERS
+========================== -->
+
+<section class="happy-divers">
+
+    <!-- Section Heading -->
+
+    <div class="testimonial-heading">
+
+        <p class="testimonial-subtitle">
+            TRUSTED BY THOUSANDS
+        </p>
+
+        <h2>Happy Divers</h2>
+
+    </div>
+
+    <!-- Testimonial Container -->
+
+    <div class="testimonial-container"
+         id="testimonialContainer">
+
+        <!-- Testimonial 1 -->
+
+        <div class="testimonial-card">
+
+            <div class="testimonial-profile">
+
+                <img src="image/anis.jpeg"
+                     alt="Anis Syahir">
+
+                <div class="profile-details">
+
+                    <h3>Anis Syahir</h3>
+
+                    <p>Rawang, Selangor</p>
+
+                    <div class="testimonial-stars">
+
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <p class="testimonial-review">
+                "Booking our Sipadan fun dive was effortless.
+                The dive masters were super attentive, and the
+                coral walls were unforgettable!"
+            </p>
+
+        </div>
+
+        <!-- Testimonial 2 -->
+
+        <div class="testimonial-card">
+
+            <div class="testimonial-profile">
+
+                <img src="image/mike.jpeg"
+                     alt="Mike Warzowski">
+
+                <div class="profile-details">
+
+                    <h3>Mike Warzowski</h3>
+
+                    <p>Warsaw, Poland</p>
+
+                    <div class="testimonial-stars">
+
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <p class="testimonial-review">
+                "Completed my PADI Open Water course in
+                Redang through DiveSphere. Great gear,
+                clear pricing, and zero stress from start
+                to finish."
+            </p>
+
+        </div>
+
+        <!-- Testimonial 3 -->
+
+        <div class="testimonial-card">
+
+            <div class="testimonial-profile">
+
+                <img src="image/lee.jpeg"
+                     alt="Lee Min Jae">
+
+                <div class="profile-details">
+
+                    <h3>Lee Min Jae</h3>
+
+                    <p>Seoul, Korea</p>
+
+                    <div class="testimonial-stars">
+
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <p class="testimonial-review">
+                "Amazing visibility at Perhentian! Everything
+                from boat transfers to equipment sizing was
+                ready when we arrived at the jetty."
+            </p>
+
+        </div>
+
+    </div>
+
+    <!-- Slider Controls -->
+
+    <div class="testimonial-controls">
+
+        <!-- Slider Indicators -->
+
+        <div class="testimonial-dots">
+
+            <button type="button"
+                    class="testimonial-dot active"
+                    data-slide="0"
+                    aria-label="Slide 1">
+            </button>
+
+            <button type="button"
+                    class="testimonial-dot"
+                    data-slide="1"
+                    aria-label="Slide 2">
+            </button>
+
+            <button type="button"
+                    class="testimonial-dot"
+                    data-slide="2"
+                    aria-label="Slide 3">
+            </button>
+
+            <button type="button"
+                    class="testimonial-dot"
+                    data-slide="3"
+                    aria-label="Slide 4">
+            </button>
+
+        </div>
+
+        <!-- Navigation Arrows -->
+
+        <div class="testimonial-arrows">
+
+            <button type="button"
+                    id="prevTestimonial"
+                    aria-label="Previous testimonial">
+
+                <i class="bi bi-arrow-left"></i>
+
+            </button>
+
+            <button type="button"
+                    id="nextTestimonial"
+                    aria-label="Next testimonial">
+
+                <i class="bi bi-arrow-right"></i>
+
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     FOOTER
+========================== -->
+
+<footer class="site-footer">
+
+    <div class="footer-container">
+
+        <div class="footer-grid">
+
+            <!-- Column 1: DiveSphere Brand -->
+
+            <div class="footer-brand-column">
+
+                <a href="index.html" class="footer-brand">
+
+                    <img src="image/logo.png"
+                         alt="DiveSphere Logo">
+
+                    <span>DiveSphere</span>
+
+                </a>
+
+                <p class="footer-description">
+                    Our mission is to make ocean exploration safe,
+                    accessible, and unforgettable for every diver.
+                </p>
+
+                <!-- Social Media Icons -->
+
+                <div class="footer-social-icons">
+
+                    <a href="https://www.facebook.com/"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       aria-label="Facebook">
+
+                        <i class="bi bi-facebook"></i>
+
+                    </a>
+
+                    <a href="https://twitter.com/"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       aria-label="Twitter">
+
+                        <i class="bi bi-twitter"></i>
+
+                    </a>
+
+                    <a href="https://www.instagram.com/"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       aria-label="Instagram">
+
+                        <i class="bi bi-instagram"></i>
+
+                    </a>
+
+                </div>
+
+            </div>
+
+            <!-- Column 2: About -->
+
+            <div class="footer-column">
+
+                <h3>About</h3>
+
+                <ul>
+
+                    <li>
+                        <a href="information.html">
+                            How it works
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="explore.html">
+                            Dive Centers
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="class.html">
+                            Padi Courses
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="#">
+                            Partner With Us
+                        </a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+            <!-- Column 3: Community -->
+
+            <div class="footer-column">
+
+                <h3>Community</h3>
+
+                <ul>
+
+                    <li>
+                        <a href="volunteerism.html">
+                            Reef Cleanups
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="#">
+                            Dive Blog
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="information.html">
+                            Safety Guidelines
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="#">
+                            Refer a buddy
+                        </a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+            <!-- Column 4: Socials -->
+
+            <div class="footer-column">
+
+                <h3>Socials</h3>
+
+                <ul>
+
+                    <li>
+                        <a href="https://www.youtube.com/"
+                           target="_blank"
+                           rel="noopener noreferrer">
+                            Youtube
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="https://www.instagram.com/"
+                           target="_blank"
+                           rel="noopener noreferrer">
+                            Instagram
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="https://www.tiktok.com/"
+                           target="_blank"
+                           rel="noopener noreferrer">
+                            Tiktok
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="https://www.facebook.com/"
+                           target="_blank"
+                           rel="noopener noreferrer">
+                            Facebook
+                        </a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+        <!-- Horizontal Divider -->
+
+        <hr class="footer-divider">
+
+        <!-- Bottom Footer -->
+
+        <div class="footer-bottom">
+
+            <p class="footer-copyright">
+                &copy;2026 DiveSphere. All rights reserved
+            </p>
+
+            <div class="footer-policy">
+
+                <a href="#">
+                    Privacy &amp; Policy
+                </a>
+
+                <a href="#">
+                    Terms &amp; Conditions
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</footer>
+
+    <!-- Bootstrap JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
